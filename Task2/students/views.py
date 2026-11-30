@@ -27,3 +27,16 @@ def delete_student(request, id):
     student = get_object_or_404(Students, id=id)
     student.delete()
     return Response(status=204)
+
+@api_view(['PUT'])
+def update_student(request, id):
+    student = get_object_or_404(Students, id=id)
+
+    serializer = StudentSerializer(student, data=request.data)
+
+    if serializer.is_valid():
+        student = serializer.save()
+        student.refresh_from_db()
+        return Response(serializer.data, status=200)
+
+    return Response(serializer.errors, status=400)
