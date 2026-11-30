@@ -782,16 +782,6 @@ Through this project, the following backend development concepts were explored:
 - Git and GitHub version control.
 - API debugging and database verification.
 
-## 24. Future Improvements
-
-- Implement student update APIs using PUT and PATCH.
-- Add authentication and authorization.
-- Add advanced input validation.
-- Add search, filtering, and pagination.
-- Implement automated API tests.
-- Add Swagger or OpenAPI documentation.
-- Prepare the application for production deployment.
-
 ## 25. Conclusion
 
 This project demonstrates the development of a student management backend application using Django, Django REST Framework, and MySQL.
@@ -800,12 +790,3 @@ It combines Raw SQL and Django ORM to explore different database management appr
 
 The project also demonstrates dynamic age calculation, multiple migrations, database-generated timestamps, request validation, and HTTP response handling.
 
----
-
-**Project:** Harri Backend Training
-
-**Task:** Task 2
-
-**Category:** Backend Development
-
-**Purpose:** Learning and practical implementation of backend development concepts.
